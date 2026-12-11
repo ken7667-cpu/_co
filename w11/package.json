@@ -1,0 +1,10 @@
+{
+  "name": "nand2tetris-vm-translator",
+  "version": "1.0.0",
+  "description": "Nand2Tetris Chapters 7 & 8 VM Translator (VM to Hack Assembly) in Node.js",
+  "type": "module",
+  "main": "VMTranslator.js",
+  "scripts": {
+    "test": "node test/test.js"
+  }
+}
